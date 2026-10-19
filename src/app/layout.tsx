@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Protap Paul" }],
   icons: {
-    icon: "/main-Logo.png",
+    icon: "/favicon.ico",
   },
 };
 

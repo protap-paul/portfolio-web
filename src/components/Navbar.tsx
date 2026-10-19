@@ -59,11 +59,11 @@ export default function Navbar() {
           >
             <span className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-white shadow-md shadow-indigo-500/20 transition-transform duration-200 group-hover:scale-105">
               <Image
-                src="/main-Logo.png"
+                src="/main-logo.png"
                 alt=""
                 fill
                 sizes="40px"
-                className="object-contain origin-top scale-[1.55]"
+                className="object-contain scale-150"
               />
             </span>
             <span className="text-xl font-bold bg-linear-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent group-hover:to-white transition-all">
