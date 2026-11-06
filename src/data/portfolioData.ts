@@ -63,7 +63,7 @@ export const portfolioData = {
       twitter: "https://twitter.com",
       email: "mailto:protappaul404@gmail.com",
     },
-    resumeUrl: "#contact",
+    resumeUrl: "https://drive.google.com/file/d/1RS7FMzqI-469fOkvhS7NwPfNCVR2RJ04/view?usp=sharing",
     avatarUrl: "/hero-logo.jpg",
     avatarFallback: "/avatar.svg",
   },
@@ -162,6 +162,26 @@ const developer: JuniorDeveloper = {
       image: "/dev-stack-project.png",
       demoUrl: "https://celadon-kangaroo-ad2f83.netlify.app/",
       metrics: "15 Technologies",
+    },
+    {
+      id: "connectHope",
+      title: "ConnectHope - Social Development Events Platform",
+      category: "Full Stack",
+      featured: true,
+      description:
+        "A community platform that helps people discover, create, and participate in social development events.",
+      longDescription:
+        "ConnectHope enables users to explore upcoming community initiatives such as cleanup campaigns, tree plantation programs, and donation drives. Users can join events, create and manage their own events, and track their participation through a personalized dashboard.",
+      tags: [
+        "Event Discovery",
+        "Event Management",
+        "Community Participation",
+        "Authentication",
+        "Full Stack"
+      ],
+      image: "/ConnectHope-project.png",
+      demoUrl: "https://connect-hope-client-vd76-beryl.vercel.app/",
+      metrics: "3 Event Categories"
     },
   ] as Project[],
 
