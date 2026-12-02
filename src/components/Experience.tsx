@@ -50,8 +50,8 @@ export default function Experience() {
             <button
               onClick={() => setActiveTab("journey")}
               className={`flex items-center gap-2 px-5 sm:px-6 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 cursor-pointer ${activeTab === "journey"
-                  ? "bg-gradient-to-r from-cyan-500 to-indigo-600 text-white shadow-md shadow-indigo-500/20"
-                  : "text-slate-400 hover:text-white"
+                ? "bg-gradient-to-r from-cyan-500 to-indigo-600 text-white shadow-md shadow-indigo-500/20"
+                : "text-slate-400 hover:text-white"
                 }`}
             >
               <Compass className="w-4 h-4" />
@@ -61,8 +61,8 @@ export default function Experience() {
             <button
               onClick={() => setActiveTab("education")}
               className={`flex items-center gap-2 px-5 sm:px-6 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 cursor-pointer ${activeTab === "education"
-                  ? "bg-gradient-to-r from-cyan-500 to-indigo-600 text-white shadow-md shadow-indigo-500/20"
-                  : "text-slate-400 hover:text-white"
+                ? "bg-gradient-to-r from-cyan-500 to-indigo-600 text-white shadow-md shadow-indigo-500/20"
+                : "text-slate-400 hover:text-white"
                 }`}
             >
               <GraduationCap className="w-4 h-4" />
@@ -161,12 +161,6 @@ export default function Experience() {
                           <Calendar className="w-3.5 h-3.5 text-indigo-400" />
                           {item.period}
                         </span>
-
-                        {item.score && (
-                          <span className="text-emerald-400 font-semibold bg-emerald-500/10 px-2 py-1 rounded border border-emerald-500/20">
-                            {item.score}
-                          </span>
-                        )}
                       </div>
                     </div>
 
