@@ -183,66 +183,87 @@ const developer: JuniorDeveloper = {
       demoUrl: "https://connect-hope-client-vd76-beryl.vercel.app/",
       metrics: "3 Event Categories"
     },
+    {
+      id: "pizzaHub",
+      title: "PizzaHub - Multi-Vendor Pizza Ordering Platform",
+      category: "Full Stack",
+      featured: true,
+      description:
+        "A full-stack multi-vendor pizza ordering platform where customers can explore menus, order pizzas, and manage their purchases.",
+      longDescription:
+        "PizzaHub is a multi-vendor food ordering platform that connects customers with pizza vendors. Customers can discover pizza menus, search and filter items, manage their favorites, and place orders. Vendors can register their businesses, manage menu items, and handle customer orders through a dedicated dashboard. The platform also includes secure authentication, role-based access control, order tracking, reviews and ratings, and email notifications.",
+      tags: [
+        "Multi-Vendor Platform",
+        "Pizza Ordering",
+        "Menu Management",
+        "Authentication",
+        "Role-Based Access Control",
+        "Order Management",
+        "Reviews & Ratings",
+        "Full Stack"
+      ],
+      image: "/PizzaHub-project.png",
+      demoUrl: "https://pizzahub-client-sigma.vercel.app",
+      metrics: "Customer & Vendor Dashboards"
+    },
   ] as Project[],
+
 
   journeyMilestones: [
     {
-      id: "m-1",
-      title: "Full-Stack Project Development & Advanced Next.js",
-      subtitle: "Independent Builder & Project Portfolio",
-      period: "2024 - Present",
-      location: "Dhaka, Bangladesh",
+      id: "web-development-start",
+      title: "Started Web Development Journey",
+      subtitle: "Building Software Engineering Foundations",
+      period: "2026 - Present",
+      location: "Self-Learning",
       description: [
-        "Architected and deployed 3+ hands-on web applications utilizing Next.js 16, React 19, TypeScript, and modern backend APIs.",
-        "Mastered server-side rendering (SSR), client-side interactivity, server actions, and database schemas with MongoDB and Mongoose.",
-        "Maintained continuous daily Git commits and open-source project documentation on GitHub.",
+        "Started learning web development and programming fundamentals.",
+        "Built foundational skills in HTML, CSS, JavaScript, and React.",
+        "Practiced creating responsive and interactive web interfaces.",
       ],
-      skills: ["Next.js", "React", "TypeScript", "Tailwind CSS", "MongoDB", "Git"],
+      skills: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Responsive Design",
+      ],
     },
     {
-      id: "m-2",
-      title: "Frontend Engineering & UI Specialization",
-      subtitle: "Hands-on Deep Dive & Practical Coding",
-      period: "2023 - 2024",
-      location: "Self-Paced / Online",
+      id: "full-stack-development",
+      title: "Full-Stack Development",
+      subtitle: "Building Practical Web Applications",
+      period: "2026 - Present",
+      location: "Online Learning & Projects",
       description: [
-        "Completed 500+ hours of focused frontend development, building responsive, accessible, and high-performance UI interfaces.",
-        "Deepened mastery in JavaScript (ES6+), asynchronous programming, REST API integration, and component state architecture.",
-        "Translated complex Figma designs into pixel-perfect responsive web pages using modern CSS and Tailwind.",
+        "Learning full-stack development with Next.js, Node.js, and Express.js.",
+        "Working with MongoDB, REST APIs, authentication, and authorization.",
+        "Building practical projects, including PizzaHub and ConnectHope.",
+        "Practicing Git, GitHub, and application deployment.",
       ],
-      skills: ["JavaScript (ES6+)", "Tailwind CSS", "HTML5/CSS3", "REST APIs", "Figma"],
-    },
-    {
-      id: "m-3",
-      title: "From Botany to Tech: Self-Taught Foundations",
-      subtitle: "Discovering Passion for Software Engineering",
-      period: "2022 - 2023",
-      location: "Self-Study / Online",
-      description: [
-        "Discovered a strong interest in programming and software development while studying Botany.",
-        "Taught myself computer science fundamentals, JavaScript algorithms, HTML5/CSS3, and modern Git version control through project-based learning.",
+      skills: [
+        "Next.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST API",
+        "Authentication",
+        "Git & GitHub",
       ],
-      skills: ["Self-Taught", "JavaScript", "HTML5/CSS3", "Git", "Problem Solving"],
     },
-  ] as MilestoneItem[],
+  ],
 
   education: [
     {
-      id: "edu-1",
-      degree: "B.Sc. (Honours) in Botany (Running)",
-      institution: "Undergraduate Studies",
-      period: "Running / Undergraduate",
-      score: "Active Student",
-      description: "Pursuing undergraduate degree in Botany while dedicating daily focused hours to self-studying modern web development, algorithms, and full-stack software architecture.",
+      id: "botany-honours",
+      degree: "BSc (Honours) in Botany",
+      institution: "Ashek Mahmud College, National University",
+      period: "2026 - Present",
+      description:
+        "Pursuing a 4-year Bachelor of Science (Honours) degree in Botany at Ashek Mahmud College under the National University of Bangladesh, alongside independently learning web development and software engineering.",
     },
-    {
-      id: "edu-2",
-      degree: "Full-Stack Web Development Track & Certifications",
-      institution: "Self-Directed & Online Bootcamps",
-      period: "2023 - Present",
-      description: "Comprehensive 600+ hours project-oriented curriculum covering JavaScript (ES6+), React 19, Next.js 16, Node.js, MongoDB, and responsive Tailwind CSS.",
-    },
-  ] as EducationItem[],
+  ],
+
 
   whyHireMe: [
     {
